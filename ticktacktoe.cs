@@ -23,7 +23,7 @@ class Program
             bool validInput = false;
             do
             {
-                Console.Write("Выберите клетку (1-9): ");
+                Console.Write("Выберите клетку (1-9): \n");
                 string input = Console.ReadLine();
 
                 if (int.TryParse(input, out choice) && choice >= 1 && choice <= 9)
